@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.error {
+  width: 50%;
+  height: 50px;
+  margin: 20px auto;
+  padding: 10px;
+  box-sizing: border-box;
+  color: red;
+  font-size: 12px;
+  background-color: white;
+  border: 1px solid red;
+  border-radius: 3px;
+  display: none;
+  &.active{
+    display: block !important;
+  }
+}
+form {
+  width: 50%;
+  height: 400px;
+  margin: 40px auto;
+  padding: 10px;
+  box-sizing: border-box;
+  color: white;
+  font-size: 12px;
+  background-color: rgb(23, 65, 4);
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 5px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  .container {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    label{
+font-size: 20px;
+color: white;
+    }
+    input{
+        width: 80%;
+        height: 40px;
+        padding: 0px 10px;
+        box-sizing: border-box;
+        border-radius: 30px;
+        outline: unset;
+        color: black;
+        transition: 500ms;
+        &:focus{
+          outline: unset;
+          width: 90%;
+        }
+    }
+    input[type=submit]{
+        width: 30%;
+        height: fit-content;
+        padding: 10px;
+        box-sizing: border-box;
+        background-color: greenyellow;
+        color: black;
+        font-size: 25px;
+        font-weight: bold;
+    }
+  }
+  .captchaContainer{
+width: 80%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    .captcha{
+        width: 80px;
+        height: 40px;
+        background-color: white;
+        color: black;
+        font-size: 15px;
+          display: flex;
+   
+    justify-content: center;
+    align-items: center;
+    }
+    button{
+        all: unset;
+          width: 50px;
+        height: 20px;
+        background-color: white;
+        color: black;
+        font-size: 15px;
+        border-radius: 20px;
+        text-align: center;
+    }
+  }
+}

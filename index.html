@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p7-web3</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <div class="error"></div>
+    <form action="#" method="post">
+          <div class="container">
+        <label for="username">username</label>
+        <input type="text" name="username" id="username">
+        </div>
+        <div class="container">
+        <label for="password">password</label>
+        <input type="password" name="password" id="password">
+        </div>
+        <div class="container">
+        <label for="captcha">captcha</label>
+        <div class="captchaContainer">
+            <div class="captcha" id="captcha"></div>
+            <button class="change" id="changeBtn">change</button>
+        </div>
+        <input type="text" name="captcha" id="captchaInput" maxlength="4">
+        </div>
+        <div class="container">
+       <input type="submit" id="loginBtn" value="login">
+        </div>
+        
+    </form>
+    <script src="./js/main.js"></script>
+</body>
+</html>
